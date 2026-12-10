@@ -39,18 +39,18 @@ I numeri tra parentesi indicano la sezione della traccia di progetto.
 - (4.4, 4.5) Stampare mappa, coordinate, legenda e posizione del naufrago, usando i simboli previsti dalla traccia.
 
 
-### Menu iniziale
+### Menu iniziale (Eduard)
 - (3, 3.1) Creare il menu iniziale con nuova partita, crediti ed esci.
 - (3.1) Inizializzare ogni partita al giorno 1 con 4 naufraghi a 10 salute, 8 cibo, 8 acqua, 0 legna, 0 corda e nessun oggetto.
 - (3.2) inserire controllo per Trucchi di gioco (svillupo dopo)
 
-### menu di gioco
+### menu di gioco (Eduard)
 - (4, 4.8) Creare il menu dell'accampamento con spedizione, raccolta, riposo, magazzino e squadra, laboratorio ed esci.
 - (4) Mostrare giorno, naufraghi vivi, risorse e oggetti chiave recuperati.
 - (4, 4.1) Mostrare salute e identificativo di ciascun naufrago e contenuto del magazzino (opzione 4 menu)
 - (4.8) Richiedere conferma prima di abbandonare la partita e tornare al menu iniziale.
 
-### Ciclo dei giorni e squadra
+### Ciclo dei giorni e squadra (Samu)
 
 - (4.1, 4) Implementare il riposo: recupero di 3 salute per ogni naufrago, fino al massimo di 10.
 - (4.1) Implementare la sera: consumo di 1 cibo e 1 acqua per naufrago, in ordine di arrivo, e perdita di 2 salute per ogni risorsa mancante.
@@ -59,18 +59,22 @@ I numeri tra parentesi indicano la sezione della traccia di progetto.
 - (2, 4.1) Gestire il GAME OVER quando la squadra è vuota o termina il giorno 30 senza vittoria, con ritorno al menu iniziale.
 - (4) Far avanzare il tempo solo dopo spedizione, raccolta o riposo; magazzino e laboratorio non consumano la giornata.
 
-### Raccolta e laboratorio (opzione 2 menu di gioco)
+### Raccolta (opzione 2 menu di gioco) (Samu)
 
 - (4.2) Consentire la raccolta ai naufraghi con almeno 3 salute, applicando a ciascuno un tiro della tabella di raccolta.
 - (4.2) Aggiungere 2 acqua complessive alla raccolta se è già stata scoperta una sorgente.
 - (4.3) Usare l'infuso su un naufrago scelto, recuperando da 1 a 6 salute senza superare 10.
 
-### Laboratorio (opzione 5 del menu di gioco)
+### Laboratorio (opzione 5 del menu di gioco) (Samu)
 - (4.3) Implementare le ricette: corda con 2 legna; infuso con 2 cibo; rete con 2 legna e 2 corda; cisterna con 4 legna e 1 corda.
 - (4.3) Consentire di costruire corda e infusi più volte, limitando rete e cisterna a un esemplare per partita.
 - (4.3) Rifiutare le costruzioni senza risorse sufficienti e applicare i bonus serali di rete (+1 cibo) e cisterna (+1 acqua).
 
-### Spedizioni ed eventi
+### Spedizioni ed eventi (opzione 1 menu di gioco)
+
+#### Movimento
+
+#### Eventi caselle
 
 - (5, 4.5) Consentire la selezione di un solo naufrago con almeno 3 salute e rifiutare la spedizione se nessuno è idoneo.
 - (4.5) Far partire ogni spedizione dall'accampamento, gestendo i comandi `w`, `a`, `s`, `d`, il rientro con `r` e il limite di 8 passi.
