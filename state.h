@@ -1,6 +1,8 @@
+#include <stdbool.h>
 
 const int giorno = 1;
-const char sequenza_trucchi = "...---...";
+const int N = 9;
+const char sequenza_trucchi[] = "...---...";
 
 int cibo = 8;
 int acqua = 8;
